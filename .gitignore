@@ -1,0 +1,9 @@
+# Artefatos de compilacao Java
+maratona-sbc-2002/out/
+*.class
+
+# Dados oficiais grandes baixados localmente apenas para validacao
+testdata/
+
+# Arquivos temporarios
+*.pdf
